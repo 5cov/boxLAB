@@ -115,7 +115,7 @@ APPS = [
     note="Безплатна за държавни училища за образователни цели. Фирми и частни организации, включително частни училища и курсове, моля, свържете се с мен преди употреба.",
   ),
   dict(
-    slug="imagebox", name="ImageBox", group="other", version="2.7",
+    slug="imagebox", name="ImageBox", group="other", version="2.9",
     img="imagebox.webp", bg="#d6d6d6",
     motto="Преглед, конвертиране и редакция на изображения",
     short="JPG, PNG, HEIC, RAW, PSD, CDR, AI, EPS и още. Вграден видео плейър и конвертор, корекции, печат и сканиране, меню с десен бутон в Windows.",
@@ -133,7 +133,7 @@ APPS = [
       "Бутон „Отвори с“ към инсталираните графични програми",
     ],
     reqs=["Windows 10 / 11 (64-bit)"],
-    downloads=[("Изтегли", "https://drive.google.com/file/d/10o6xnFEgeAXe3vDWp8zsMofTRRjuY5nA/view?usp=drive_link", "319 MB")],
+    downloads=[("Изтегли", "https://drive.google.com/file/d/19iblsMeoyLmFBuUesYkCMWywZe3ZZgOX/view?usp=drive_link", "329 MB")],
     note="ImageBox е безплатна програма и не се продава.",
   ),
   dict(
