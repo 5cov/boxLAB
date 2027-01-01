@@ -71,7 +71,7 @@ APPS = [
     downloads=[("Изтегли", "https://drive.google.com/file/d/1Hf_mr8f53ITGiLJ4NSSNK9ZMdFgHavs0/view?usp=drive_link", "82 MB")],
   ),
   dict(
-    slug="schbox", name="SCHBox", group="school", version="3.13.5",
+    slug="schbox", name="SCHBox", group="school", version="3.13.8",
     img="schbox.webp", bg="#242449",
     motto="Създаване на учебни седмични разписания",
     short="Седмични програми за класове, учители и кабинети. Учители специалисти, заключени часове, ръчно местене с влачене, други дейности и дежурства. Експорт в Word, Excel и PDF и директен печат.",
@@ -93,7 +93,7 @@ APPS = [
       "Собствен файл на училището (.schb), в който се пазят всички данни: учители, нормативи, програми и дежурства",
     ],
     reqs=["Windows 10 / 11 (64-bit)"],
-    downloads=[("Изтегли", "https://drive.google.com/file/d/1BE9aD2YXQoH813isUX9JzH2riDdboekC/view?usp=drive_link", "67 MB")],
+    downloads=[("Изтегли", "https://drive.google.com/file/d/1ft1tn-IBz1TvYDjLQ_-IE6ed_AtLuDeA/view?usp=drive_link", "67 MB")],
   ),
   dict(
     slug="boxmag", name="BoxMAG", group="other", version="2.4",
